@@ -1,12 +1,12 @@
 # Alpha Privacy Policy
 
-**Effective date:** 11 November 2026
+**Effective date:** 20 December 2026
 
 Alpha is a local-first chess-analysis application. This policy covers the Android application and the source distribution at [codewithpb11/Alpha-Bot](https://github.com/codewithpb11/Alpha-Bot).
 
 ## Summary
 
-Alpha does not require an account, does not ask for Chess.com or Lichess passwords, cookies, or access tokens, and does not contain advertising, tracking, or analytics SDKs. It performs chess analysis on the device. It contacts Chess.com or Lichess only when a user explicitly chooses to import public games for a public username.
+Alpha does not require an account, does not ask for Chess.com or Lichess passwords, cookies, or access tokens, and does not contain advertising, tracking, or analytics SDKs. It performs chess analysis on the device. It contacts Chess.com or Lichess only when a user explicitly chooses to import public games for a public username. If a user chooses to activate Alpha Pro, Alpha contacts Gumroad directly to verify the licence key the user enters.
 
 ## Information Alpha processes
 
@@ -31,6 +31,12 @@ Those requests contain the public username you entered as part of the request UR
 Chess.com and Lichess process requests under their own terms and privacy policies. Only request public information that you are permitted to access.
 
 The desktop development server described in this repository can make the same public-data requests from the computer running it. It is designed to bind to `127.0.0.1` only.
+
+## Optional Alpha Pro verification
+
+When you choose to activate Alpha Pro, Alpha sends the Gumroad licence key you enter and Alpha's public product ID directly to Gumroad's licence-verification endpoint over HTTPS. This confirms whether the purchase is active and determines the one-year official-build Pro term.
+
+Alpha does not send the licence key to an Alpha-operated server and does not retain the key after verification. The application stores only the local activation state, purchase identifier (if provided by Gumroad), verification time, and expiry time. Gumroad processes the verification request under its own privacy policy.
 
 ## Information Alpha does not collect
 
