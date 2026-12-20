@@ -27,8 +27,8 @@
         <p>Alpha does not proxy those requests or send imported games, engine evaluations, or chess analysis to an Alpha-operated server. Chess.com and Lichess process requests under their own terms and privacy policies.</p>
 
         <h2>Optional Alpha Pro verification</h2>
-        <p>If you choose to activate Alpha Pro, Alpha sends the Gumroad licence key you enter and Alpha's public product ID directly to Gumroad's licence-verification endpoint over HTTPS. This confirms whether the purchase is active and determines the one-year official-build Pro term.</p>
-        <p>Alpha does not send the licence key to an Alpha-operated server and does not retain the key after verification. It stores only the activation state, purchase identifier (if provided by Gumroad), verification time, and expiry time locally on the device. Gumroad processes verification requests under its own privacy policy.</p>
+        <p>If you choose to activate Alpha Pro, the Windows desktop app passes the Gumroad licence key you enter to its bundled loopback-only service. That service immediately sends the key and Alpha's public product ID directly to Gumroad's licence-verification endpoint over HTTPS. This confirms whether the purchase is active and determines the one-year official-build Pro term.</p>
+        <p>Alpha does not send the licence key to an Alpha-operated online server and does not retain the key after verification. It stores only the activation state, purchase identifier (if provided by Gumroad), verification time, and expiry time locally on the device. Gumroad processes verification requests under its own privacy policy.</p>
 
         <h2>Information Alpha does not collect</h2>
         <ul>

@@ -34,9 +34,9 @@ The desktop development server described in this repository can make the same pu
 
 ## Optional Alpha Pro verification
 
-When you choose to activate Alpha Pro, Alpha sends the Gumroad licence key you enter and Alpha's public product ID directly to Gumroad's licence-verification endpoint over HTTPS. This confirms whether the purchase is active and determines the one-year official-build Pro term.
+When you choose to activate Alpha Pro, the Windows desktop app passes the Gumroad licence key you enter to its bundled loopback-only service. That service immediately sends the key and Alpha's public product ID directly to Gumroad's licence-verification endpoint over HTTPS. This confirms whether the purchase is active and determines the one-year official-build Pro term.
 
-Alpha does not send the licence key to an Alpha-operated server and does not retain the key after verification. The application stores only the local activation state, purchase identifier (if provided by Gumroad), verification time, and expiry time. Gumroad processes the verification request under its own privacy policy.
+Alpha does not send the licence key to an Alpha-operated online server and does not retain the key after verification. The application stores only the local activation state, purchase identifier (if provided by Gumroad), verification time, and expiry time. Gumroad processes the verification request under its own privacy policy.
 
 ## Information Alpha does not collect
 
